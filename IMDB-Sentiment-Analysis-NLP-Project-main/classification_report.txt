@@ -1,0 +1,26 @@
+Dataset rows: 50000
+Logistic Regression Accuracy: 0.8954
+
+              precision    recall  f1-score   support
+
+    Negative     0.9004    0.8892    0.8947      5000
+    Positive     0.8906    0.9016    0.8960      5000
+
+    accuracy                         0.8954     10000
+   macro avg     0.8955    0.8954    0.8954     10000
+weighted avg     0.8955    0.8954    0.8954     10000
+
+LinearSVC Accuracy: 0.8907
+
+              precision    recall  f1-score   support
+
+    Negative     0.8947    0.8856    0.8901      5000
+    Positive     0.8868    0.8958    0.8913      5000
+
+    accuracy                         0.8907     10000
+   macro avg     0.8907    0.8907    0.8907     10000
+weighted avg     0.8907    0.8907    0.8907     10000
+
+LinearSVC confusion matrix: [[4428, 572], [521, 4479]]
+Positive sample: Positive Review
+Negative sample: Negative Review
